@@ -8,7 +8,7 @@ from catalog.pagination import StandardResultsSetPagination
 class ProductViewSet(viewsets.ModelViewSet):
     queryset = Product.objects.select_related("category").all()
     serializer_class = ProductSerializer
-    permission_classes = (IsAdminOrReadOnly,)
+    #permission_classes = (IsAdminOrReadOnly,)
     pagination_class = StandardResultsSetPagination
     filter_backends = (filters.SearchFilter, filters.OrderingFilter)
     search_fields = ("name","slug","category__name")

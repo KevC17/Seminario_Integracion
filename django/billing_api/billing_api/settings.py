@@ -46,6 +46,8 @@ INSTALLED_APPS = [
     'django_filters',
     'users',
     'catalog',
+    'invoices',
+    'warehouses',
 ]
 
 REST_FRAMEWORK = {
