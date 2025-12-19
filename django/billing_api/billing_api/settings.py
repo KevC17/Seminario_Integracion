@@ -48,6 +48,7 @@ INSTALLED_APPS = [
     'catalog',
     'invoices',
     'warehouses',
+    'payments',
 ]
 
 REST_FRAMEWORK = {
