@@ -1,0 +1,118 @@
+# ==========================
+# Node & React Base
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+.pnpm-store/
+
+# ==========================
+# Build Output
+# ==========================
+dist/
+build/
+out/
+.next/
+.cache/
+.tmp/
+coverage/
+temp/
+tmp/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ==========================
+# IDE / Editor
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================
+# OS-specific files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Test & Reports
+# ==========================
+coverage/
+cypress/videos/
+cypress/screenshots/
+jest-html-reporters-*
+
+# ==========================
+# Miscellaneous
+# ==========================
+*.local
+*.lock
+*.pid
+*.seed
+*.tgz
+*.zip
+
+# ==========================
+# React / Vite Specific
+# ==========================
+vite.config.ts.timestamp-*
+.vite/
+vite-dist/
+vite-temp/
+
+# ==========================
+# Project structure with multiple apps
+# ==========================
+# Ignore node_modules and build outputs in subprojects
+*/node_modules/
+*/dist/
+*/build/
+*/coverage/
+*/.env
+*/.env.local
+
+# ==========================
+# Optional: Mac/Windows temp files
+# ==========================
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================
+# Optional: If you use Firebase, Amplify, or Netlify
+# ==========================
+.firebase/
+.amplify/
+.netlify/
+.vercel/
+
+# ==========================
+# Optional: If you use Docker
+# ==========================
+docker-compose.override.yml
+*.env.docker
+.docker/
